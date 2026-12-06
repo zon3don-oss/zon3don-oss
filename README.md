@@ -30,8 +30,8 @@ I study **Supply Chain Management** and build software around it: warehouse and 
 ## Featured projects
 
 <div align="center">
-<a href="https://github.com/zon3don-oss/inventory-warehouse-wms"><img src="profile/cards/05-repo-warehouse.svg" alt="Warehouse Hero — warehouse management software" width="49%"/></a>
-<a href="https://github.com/zon3don-oss/HYPERCHOMP"><img src="profile/cards/05-repo-hyperchomp.svg" alt="HyperChomp — arcade chomper game" width="49%"/></a>
+<img src="profile/cards/05-repo-warehouse.svg" alt="Warehouse Hero — warehouse management software" width="49%"/>
+<a href="https://zon3don.itch.io/hyperchomp"><img src="profile/cards/05-repo-hyperchomp.svg" alt="HyperChomp — arcade chomper game" width="49%"/></a>
 </div>
 <div align="center">
 <a href="https://github.com/zon3don-oss/skybroom"><img src="profile/cards/05-repo-skybroom.svg" alt="Sky Broom — 3D flying sports game" width="49%"/></a>
