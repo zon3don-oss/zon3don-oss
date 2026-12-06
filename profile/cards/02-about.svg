@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="296" viewBox="0 0 800 296">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0C0C17"/>
+      <stop offset="1" stop-color="#040409"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="296" rx="16" fill="url(#bg2)"/>
+  <rect width="800" height="296" rx="16" fill="none" stroke="#7C3AED" stroke-opacity="0.45"/>
+  <circle cx="26" cy="24" r="6" fill="#5B21B6"/>
+  <circle cx="48" cy="24" r="6" fill="#7C3AED"/>
+  <circle cx="70" cy="24" r="6" fill="#C9A24B"/>
+  <text x="92" y="30" font-family="Consolas, Menlo, monospace" font-size="13" fill="#ABA9C2">about.js</text>
+  <line x1="0" y1="46" x2="800" y2="46" stroke="#7C3AED" stroke-opacity="0.3"/>
+  <g font-family="Consolas, Menlo, monospace" font-size="16">
+    <text x="36" y="80" fill="#ABA9C2" font-style="italic">// Colin Yarbro, in code</text>
+    <text x="36" y="108"><tspan fill="#C4B5FD">const</tspan><tspan fill="#F6F5FC"> colin </tspan><tspan fill="#ABA9C2">= {</tspan></text>
+    <text x="60" y="136"><tspan fill="#8B5CF6">studies</tspan><tspan fill="#ABA9C2">: </tspan><tspan fill="#C9A24B">"Supply Chain Management"</tspan><tspan fill="#ABA9C2">,</tspan></text>
+    <text x="60" y="164"><tspan fill="#8B5CF6">builds</tspan><tspan fill="#ABA9C2">: [</tspan><tspan fill="#C9A24B">"warehouse software"</tspan><tspan fill="#ABA9C2">, </tspan><tspan fill="#C9A24B">"websites for local businesses"</tspan><tspan fill="#ABA9C2">, </tspan><tspan fill="#C9A24B">"games"</tspan><tspan fill="#ABA9C2">],</tspan></text>
+    <text x="60" y="192"><tspan fill="#8B5CF6">stack</tspan><tspan fill="#ABA9C2">: [</tspan><tspan fill="#C9A24B">"TypeScript"</tspan><tspan fill="#ABA9C2">, </tspan><tspan fill="#C9A24B">"JavaScript"</tspan><tspan fill="#ABA9C2">, </tspan><tspan fill="#C9A24B">"Python"</tspan><tspan fill="#ABA9C2">, </tspan><tspan fill="#C9A24B">"React"</tspan><tspan fill="#ABA9C2">, </tspan><tspan fill="#C9A24B">"Three.js"</tspan><tspan fill="#ABA9C2">],</tspan></text>
+    <text x="60" y="220"><tspan fill="#8B5CF6">focus</tspan><tspan fill="#ABA9C2">: </tspan><tspan fill="#C9A24B">"inventory, logistics, and operations that run clean"</tspan><tspan fill="#ABA9C2">,</tspan></text>
+    <text x="60" y="248"><tspan fill="#8B5CF6">currently</tspan><tspan fill="#ABA9C2">: </tspan><tspan fill="#C9A24B">"Warehouse Hero WMS, and the next game"</tspan></text>
+    <text x="36" y="276" fill="#ABA9C2">};</text>
+  </g>
+</svg>
