@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="profile/cards/01-header.svg" alt="Colin Yarbroh — Supply Chain Management, Software, Games" width="100%"/>
+<img src="profile/cards/01-header-v2.svg" alt="Colin Yarbroh — Supply Chain Management, Software, Games" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=8B5CF6&background=04040900&center=true&vCenter=true&width=640&lines=Supply+Chain+Management+student;Building+warehouse+software;Shipping+games+and+websites" alt="Supply Chain Management student. Building warehouse software. Shipping games and websites."/>
 
@@ -32,8 +32,8 @@ I study **Supply Chain Management** and build software around it: warehouse and 
 </div>
 
 <div align="center">
-<img src="profile/cards/08-radar.svg" alt="Five lanes radar: supply chain, games, software, content, client work" width="49%"/>
-<img src="profile/cards/09-milestones.svg" alt="Milestones: 732 contributions, 24 repositories, 2 games shipped, 1 client platform live" width="49%"/>
+<img src="profile/cards/08-radar-v2.svg" alt="Five lanes radar: supply chain, games, software, content, client work" width="49%"/>
+<img src="profile/cards/09-milestones-v2.svg" alt="Milestones: 732 contributions, 24 repositories, 2 games shipped, 1 client platform live" width="49%"/>
 </div>
 
 ## Featured projects
