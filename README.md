@@ -38,13 +38,9 @@ I study **Supply Chain Management** and build software around it: warehouse and 
 <a href="https://github.com/zon3don-oss/procurement-os"><img src="profile/cards/05-repo-procurement.svg" alt="Procurement OS — procurement workspace" width="49%"/></a>
 </div>
 
-<!-- SNAKE: after this repo is live, run the "Generate Snake" workflow once
-     (Actions tab > Generate Snake > Run workflow), then uncomment the block
-     below. It draws the snake eating the contribution graph, refreshed daily.
 <div align="center">
 <img src="https://raw.githubusercontent.com/zon3don-oss/zon3don-oss/output/snake-dark.svg" alt="Contribution snake animation"/>
 </div>
--->
 
 ## Connect
 
