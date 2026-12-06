@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="392" height="76" viewBox="0 0 392 76">
+  <defs><linearGradient id="bgEM" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0C0C17"/><stop offset="1" stop-color="#040409"/></linearGradient></defs>
+  <rect width="392" height="76" rx="16" fill="url(#bgEM)"/>
+  <rect width="392" height="76" rx="16" fill="none" stroke="#7C3AED" stroke-opacity="0.45"/>
+
+<rect x="24" y="18" width="40" height="40" rx="10" fill="#7C3AED"/>
+<g fill="none" stroke="#F6F5FC" stroke-width="2.4"><rect x="33" y="27" width="22" height="22" rx="3"/><polyline points="33,29 44,38 55,29"/></g>
+<text x="82" y="38" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#F6F5FC">Email</text>
+<text x="82" y="60" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#ABA9C2">zon3don@gmail.com &#183; new project? talk to me</text>
+</svg>
