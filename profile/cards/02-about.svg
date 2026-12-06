@@ -13,7 +13,7 @@
   <text x="92" y="30" font-family="Consolas, Menlo, monospace" font-size="13" fill="#ABA9C2">about.js</text>
   <line x1="0" y1="46" x2="800" y2="46" stroke="#7C3AED" stroke-opacity="0.3"/>
   <g font-family="Consolas, Menlo, monospace" font-size="16">
-    <text x="36" y="80" fill="#ABA9C2" font-style="italic">// Colin Yarbro, in code</text>
+    <text x="36" y="80" fill="#ABA9C2" font-style="italic">// Colin Yarbroh, in code</text>
     <text x="36" y="108"><tspan fill="#C4B5FD">const</tspan><tspan fill="#F6F5FC"> colin </tspan><tspan fill="#ABA9C2">= {</tspan></text>
     <text x="60" y="136"><tspan fill="#8B5CF6">studies</tspan><tspan fill="#ABA9C2">: </tspan><tspan fill="#C9A24B">"Supply Chain Management"</tspan><tspan fill="#ABA9C2">,</tspan></text>
     <text x="60" y="164"><tspan fill="#8B5CF6">builds</tspan><tspan fill="#ABA9C2">: [</tspan><tspan fill="#C9A24B">"warehouse software"</tspan><tspan fill="#ABA9C2">, </tspan><tspan fill="#C9A24B">"websites for local businesses"</tspan><tspan fill="#ABA9C2">, </tspan><tspan fill="#C9A24B">"games"</tspan><tspan fill="#ABA9C2">],</tspan></text>
