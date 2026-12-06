@@ -4,7 +4,7 @@
   <rect width="800" height="118" rx="16" fill="none" stroke="#7C3AED" stroke-opacity="0.45"/>
   <text x="28" y="40" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="3" fill="#A78BFA">ALWAYS SHIPPING</text>
   <rect x="28" y="50" width="40" height="3" fill="#C9A24B"/>
-  <text x="28" y="94" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="800" fill="#C9A24B">740</text>
+  <text x="28" y="94" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="800" fill="#C9A24B">740+</text>
   <text x="118" y="94" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#F6F5FC">contributions in the last year, and the number keeps climbing</text>
   <text x="772" y="94" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#ABA9C2" text-anchor="end">ON GITHUB SINCE SEP 2026</text>
 </svg>
