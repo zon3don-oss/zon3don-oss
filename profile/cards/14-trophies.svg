@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="196" viewBox="0 0 800 196">
+  <defs><linearGradient id="bgT" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0C0C17"/><stop offset="1" stop-color="#040409"/></linearGradient></defs>
+  <rect width="800" height="196" rx="16" fill="url(#bgT)"/>
+  <rect width="800" height="196" rx="16" fill="none" stroke="#7C3AED" stroke-opacity="0.45"/>
+
+<text x="28" y="40" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="3" fill="#A78BFA">TROPHY CASE</text>
+  <text x="772" y="40" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#ABA9C2" text-anchor="end">OPERATIONS MILESTONES</text>
+  <rect x="28" y="50" width="40" height="3" fill="#C9A24B"/>
+<text x="98.0" y="122" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="800" fill="#C9A24B" text-anchor="middle">25</text>
+<text x="98.0" y="150" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#ABA9C2" text-anchor="middle">REPOS IN THE FLEET</text>
+<line x1="172.0" y1="86" x2="172.0" y2="158" stroke="#7C3AED" stroke-opacity="0.25"/>
+<text x="246.0" y="122" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="800" fill="#C9A24B" text-anchor="middle">1</text>
+<text x="246.0" y="150" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#ABA9C2" text-anchor="middle">STAR EARNED</text>
+<line x1="320.0" y1="86" x2="320.0" y2="158" stroke="#7C3AED" stroke-opacity="0.25"/>
+<text x="394.0" y="122" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="800" fill="#C9A24B" text-anchor="middle">0</text>
+<text x="394.0" y="150" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#ABA9C2" text-anchor="middle">CREW &#183; FOLLOWERS</text>
+<line x1="468.0" y1="86" x2="468.0" y2="158" stroke="#7C3AED" stroke-opacity="0.25"/>
+<text x="542.0" y="122" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="800" fill="#C9A24B" text-anchor="middle">17</text>
+<text x="542.0" y="150" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#ABA9C2" text-anchor="middle">OPEN TICKETS</text>
+<line x1="616.0" y1="86" x2="616.0" y2="158" stroke="#7C3AED" stroke-opacity="0.25"/>
+<text x="690.0" y="122" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="800" fill="#C9A24B" text-anchor="middle">5</text>
+<text x="690.0" y="150" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#ABA9C2" text-anchor="middle">LANGUAGES</text>
+<text x="28" y="182" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#ABA9C2">every number is live from my repos &#183; checked Dec 6, 2026</text>
+</svg>
