@@ -28,7 +28,7 @@ I study **Supply Chain Management** and build software around it: warehouse and 
 </div>
 
 <div align="center">
-<img src="https://streak-stats.demolab.com/?user=zon3don-oss&background=0C0C17&stroke=7C3AED&ring=C9A24B&fire=C9A24B&currStreakLabel=A78BFA&sideLabels=ABA9C2&currStreakNum=F6F5FC&sideNums=F6F5FC&dates=ABA9C2&hide_border=true" alt="Colin Yarbroh's GitHub contribution streak"/>
+<img src="profile/cards/11-consistency.svg" alt="Always shipping: 740 contributions in the last year" width="100%"/>
 </div>
 
 <div align="center">
