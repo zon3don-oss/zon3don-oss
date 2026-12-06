@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="392" height="76" viewBox="0 0 392 76">
+  <defs>
+    <linearGradient id="bg10" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0C0C17"/>
+      <stop offset="1" stop-color="#040409"/>
+    </linearGradient>
+  </defs>
+  <rect width="392" height="76" rx="16" fill="url(#bg10)"/>
+  <rect width="392" height="76" rx="16" fill="none" stroke="#7C3AED" stroke-opacity="0.45"/>
+  <rect x="24" y="18" width="40" height="40" rx="10" fill="#7C3AED"/>
+  <text x="44" y="47" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="800" fill="#F6F5FC">in</text>
+  <text x="82" y="38" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#F6F5FC">LinkedIn</text>
+  <text x="82" y="60" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#ABA9C2">Connect with Colin Yarbro</text>
+  <text x="356" y="47" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#C9A24B">&#8594;</text>
+</svg>
