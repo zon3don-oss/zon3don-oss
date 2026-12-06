@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="104" viewBox="0 0 800 104">
+  <defs>
+    <linearGradient id="bg12" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0C0C17"/>
+      <stop offset="1" stop-color="#040409"/>
+    </linearGradient>
+    <radialGradient id="glow12" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#7C3AED" stop-opacity="0.4"/>
+      <stop offset="1" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="104" rx="16" fill="url(#bg12)"/>
+  <rect width="800" height="104" rx="16" fill="none" stroke="#7C3AED" stroke-opacity="0.45"/>
+  <circle cx="400" cy="120" r="150" fill="url(#glow12)"/>
+  <rect x="368" y="26" width="64" height="3" fill="#C9A24B"/>
+  <text x="400" y="62" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#F6F5FC">Thanks for stopping by.</text>
+  <text x="400" y="88" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#ABA9C2">New projects land here as they ship.</text>
+</svg>
