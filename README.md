@@ -58,6 +58,9 @@ I study **Supply Chain Management** and build software around it: warehouse and 
 <a href="https://1061227717173.gumroad.com"><img src="profile/cards/06-link-gumroad.svg" alt="Gumroad — The Template Shop, Notion templates" width="49%"/></a>
 </div>
 <div align="center">
+<a href="https://www.instagram.com/cyarbroh"><img src="profile/cards/06-link-instagram.svg" alt="Instagram — @cyarbroh, scan the QR code to follow" width="49%"/></a>
+</div>
+<div align="center">
 <a href="https://www.youtube.com/@theglobalplug"><img src="profile/cards/10-link-youtube.svg" alt="YouTube — The Global Plug, economics explained in motion" width="100%"/></a>
 </div>
 
