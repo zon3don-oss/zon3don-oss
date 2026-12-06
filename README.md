@@ -28,12 +28,12 @@ I study **Supply Chain Management** and build software around it: warehouse and 
 </div>
 
 <div align="center">
-<img src="profile/cards/11-consistency.svg" alt="Always shipping: 740 contributions in the last year" width="100%"/>
+<img src="profile/cards/11-consistency-v2.svg" alt="Always shipping: 740 contributions in the last year" width="100%"/>
 </div>
 
 <div align="center">
 <img src="profile/cards/08-radar-v2.svg" alt="Five lanes radar: supply chain, games, software, content, client work" width="49%"/>
-<img src="profile/cards/09-milestones-v2.svg" alt="Milestones: 732 contributions, 24 repositories, 2 games shipped, 1 client platform live" width="49%"/>
+<img src="profile/cards/09-milestones-v2.svg" alt="Milestones: 740+ contributions, 24 repositories, 2 games shipped, 1 client platform live" width="49%"/>
 </div>
 
 ## Featured projects
