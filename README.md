@@ -79,7 +79,7 @@ I study **Supply Chain Management** and build software around it: warehouse and 
 </div>
 <div align="center">
 <a href="https://www.instagram.com/cyarbroh"><img src="profile/cards/06-link-instagram.svg" alt="Instagram — @cyarbroh, scan the QR code to follow" width="49%"/></a>
-<a href="mailto:zon3don@gmail.com"><img src="profile/cards/06-link-email.svg" alt="Email — zon3don@gmail.com, new project? talk to me" width="49%"/></a>
+<a href="mailto:cyarborough@students.pccc.edu"><img src="profile/cards/06-link-email.svg" alt="Email — cyarborough@students.pccc.edu" width="49%"/></a>
 </div>
 <div align="center">
 <a href="https://www.youtube.com/@theglobalplug"><img src="profile/cards/10-link-youtube.svg" alt="YouTube — The Global Plug, economics explained in motion" width="100%"/></a>
