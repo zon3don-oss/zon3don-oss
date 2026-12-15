@@ -1,6 +1,10 @@
 <div align="center">
 
-<img src="profile/cards/01-header-v2.svg" alt="Colin Yarbroh — Supply Chain Management, Software, Games" width="100%"/>
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="profile/cards/01-hero.svg"/>
+<source media="(prefers-color-scheme: light)" srcset="profile/cards/01-hero-light.svg"/>
+<img src="profile/cards/01-hero.svg" alt="Colin Yarbroh. Supply chain, software, games. I build the systems behind the work. Warehouse software, one live client build, games, economics in motion." width="100%"/>
+</picture>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=8B5CF6&background=04040900&center=true&vCenter=true&width=640&lines=Supply+Chain+Management+student;Building+warehouse+software;Shipping+games+and+websites" alt="Supply Chain Management student. Building warehouse software. Shipping games and websites."/>
 
@@ -8,58 +12,58 @@
 
 </div>
 
-## About me
+## Two doors
 
-<img src="profile/cards/02-about.svg" alt="About Colin Yarbroh, written as code" width="100%"/>
+**Build with me:** builders, sellers, creators. Want in? Pull up.
 
-I study **Supply Chain Management** and build software around it: warehouse and inventory tools, websites for local businesses, and browser games. The through-line is operations — inventory, logistics, and systems that run clean. Everything below is real work from my own repositories.
+**Hire me:** warehouse software, websites, games, econ. You bring the problem. I build.
 
-## What I build
+**Tap in:** [Instagram @cyarbroh](https://www.instagram.com/cyarbroh)
 
-- **Warehouse & supply chain software** — Warehouse Hero, a warehouse management system for inventory, receiving, and put-away, plus procurement tooling.
-- **Websites for local businesses** — fast, clean sites with booking and intake built in, made to bring in customers.
-- **Games** — browser games built to a finished standard, including HyperChomp and the 3D flying sports game Sky Broom.
+## What's moving
 
-<img src="profile/cards/03-stack.svg" alt="Tech stack: JavaScript, TypeScript, Python, HTML5, CSS3, React, Three.js, Vite, Node.js, Git" width="100%"/>
+<img src="profile/cards/02-status.svg" alt="What is moving: MJE Financials live, Warehouse Hero building, The Global Plug publishing, HyperChomp playable" width="100%"/>
 
-<div align="center">
-<img src="profile/cards/04-stats.svg" alt="By the numbers: 24 repositories, 5 languages, 3 project lanes" width="49%"/>
-<img src="profile/cards/04-languages.svg" alt="Most used languages by repository: Python 31%, TypeScript 23%, JavaScript 23%, HTML 15%, CSS 8%" width="49%"/>
-</div>
+<img src="profile/cards/16-animated-divider.svg" alt="" width="100%"/>
 
-<div align="center">
-<img src="profile/cards/12-freight-log.svg" alt="Freight log: 41 public contributions in Sep-Dec 2026, shipping days Sep 24, Nov 7, Dec 6" width="100%"/>
-</div>
+## Proof
 
-<div align="center">
-<img src="profile/cards/13-activity-60d.svg" alt="Last 60 days on the dock: 2 shipping days, Nov 7 and Dec 6" width="100%"/>
-</div>
+### MJE Financials · One live client build
+
+<img src="assets/mje-live-proof.jpg" alt="Real MJE Financials live public site screenshots, desktop and phone. MJE is the one live client build" width="100%"/>
+
+<img src="assets/mje-screenshot-pan-optimized.gif" alt="Pan of a real MJE Financials public site screenshot" width="100%"/>
 
 <div align="center">
-<img src="profile/cards/11-consistency-v2.svg" alt="Always shipping: 740 commits in the last year" width="100%"/>
+<img src="profile/cards/05-mje.svg" alt="MJE Financials: English and Spanish, booking, intake, document upload, private client system" width="49%"/>
+<img src="profile/cards/05-repo-warehouse.svg" alt="Warehouse Hero: warehouse management software, building, no public link or screenshot yet, card is a graphic not proof" width="49%"/>
 </div>
+
+**English. Spanish. Booking. Intake. Upload.** Warehouse Hero is in build mode.
+
+### Games
 
 <div align="center">
-<img src="profile/cards/08-radar-v2.svg" alt="Five lanes radar: supply chain, games, software, content, client work" width="49%"/>
-<img src="profile/cards/09-milestones-v2.svg" alt="Milestones: 740+ commits, 24 repositories, 2 games shipped, 1 client platform live" width="49%"/>
-</div>
-
-<div align="center">
-<img src="profile/cards/14-trophies.svg" alt="Trophy case: 25 repositories, 1 star earned, 0 followers, 17 open tickets, 5 languages" width="100%"/>
-</div>
-
-## Featured projects
-
-<div align="center">
-<img src="profile/cards/05-repo-warehouse.svg" alt="Warehouse Hero — warehouse management software" width="49%"/>
-<a href="https://zon3don.itch.io/hyperchomp"><img src="profile/cards/05-repo-hyperchomp.svg" alt="HyperChomp — arcade chomper game" width="49%"/></a>
+<a href="https://zon3don.itch.io/hyperchomp"><img src="assets/hyperchomp-real-gameplay.jpg" alt="HyperChomp real gameplay screenshot" width="49%"/></a>
+<img src="assets/keylight-real-gameplay.jpg" alt="KEYLIGHT real gameplay screenshot, no public link claimed" width="49%"/>
 </div>
 <div align="center">
-<a href="https://github.com/zon3don-oss/skybroom"><img src="profile/cards/05-repo-skybroom.svg" alt="Sky Broom — 3D flying sports game" width="49%"/></a>
-<a href="https://github.com/zon3don-oss/procurement-os"><img src="profile/cards/05-repo-procurement.svg" alt="Procurement OS — procurement workspace" width="49%"/></a>
+<img src="assets/hyperchomp-intro-not-gameplay.gif" alt="HyperChomp preview intro, not gameplay" width="49%"/>
+<img src="assets/keylight-intro-not-gameplay.gif" alt="KEYLIGHT intro, not gameplay" width="49%"/>
 </div>
 
-<p align="center"><sub>Sky Broom is public, so its badges are live. Warehouse Hero and Procurement OS stay private until they ship.</sub></p>
+**HyperChomp, play it right now. KEYLIGHT, not public.**
+
+<div align="center">
+<a href="https://zon3don.itch.io/hyperchomp"><img src="profile/cards/05-hyperchomp.svg" alt="HyperChomp, playable now" width="49%"/></a>
+<img src="profile/cards/05-keylight.svg" alt="KEYLIGHT browser game. Real gameplay screenshot above, intro labeled, no public link claimed" width="49%"/>
+</div>
+
+### Sky Broom · Public Phase 1
+
+<div align="center">
+<a href="https://github.com/zon3don-oss/skybroom"><img src="profile/cards/05-skybroom.svg" alt="Sky Broom, public repo, Phase 1: flight, pitch, hoops, and intro camera" width="49%"/></a>
+</div>
 
 <div align="center">
 <a href="https://github.com/zon3don-oss/skybroom"><img src="https://img.shields.io/github/stars/zon3don-oss/skybroom?style=flat-square&color=7C3AED&labelColor=0C0C17" alt="Sky Broom stars"/></a>
@@ -67,22 +71,89 @@ I study **Supply Chain Management** and build software around it: warehouse and 
 <a href="https://github.com/zon3don-oss/skybroom"><img src="https://img.shields.io/github/last-commit/zon3don-oss/skybroom?style=flat-square&color=7C3AED&labelColor=0C0C17" alt="Sky Broom last commit"/></a>
 </div>
 
+Code's open. Run it. Tell me how it flies.
+
+### The Global Plug · Publishing
+
+<a href="https://www.youtube.com/@theglobalplug"><img src="profile/cards/10-youtube.svg" alt="The Global Plug on YouTube" width="100%"/></a>
+
+<div align="center">
+<a href="https://youtu.be/pVo_U86RqqU"><img src="assets/global-plug-ep10.jpg" alt="The Global Plug episode 10 thumbnail" width="32%"/></a>
+<a href="https://youtu.be/IyGnObL_yVw"><img src="assets/global-plug-ep12.jpg" alt="The Global Plug episode 12 thumbnail" width="32%"/></a>
+<a href="https://youtu.be/NlmvTbnZCGc"><img src="assets/global-plug-ep13.jpg" alt="The Global Plug episode 13 thumbnail" width="32%"/></a>
+</div>
+
+**Econ without the textbook voice.**
+
+<a href="https://www.youtube.com/@theglobalplug"><img src="assets/global-plug-more-episodes-grid.jpg" alt="The Global Plug episode thumbnails: episodes 3, 4, 5, 6, 7, 8, 9, and 11" width="100%"/></a>
+
+<a href="https://www.youtube.com/@theglobalplug"><img src="assets/global-plug-shorts-grid.jpg" alt="Ten The Global Plug Shorts covers" width="100%"/></a>
+
+<img src="profile/cards/16-animated-divider.svg" alt="" width="100%"/>
+
+## About me
+
+<img src="profile/cards/02-about.svg" alt="About Colin Yarbroh, written as code" width="100%"/>
+
+<img src="profile/cards/17-terminal-whoami.svg" alt="Terminal: whoami, current builds, and stack" width="100%"/>
+
+<img src="profile/cards/03-route.svg" alt="Supply chain route: source, receive, store, pick, ship" width="100%"/>
+<img src="profile/cards/03-stack.svg" alt="Tech stack: JavaScript, TypeScript, Python, HTML5, CSS3, React, Three.js, Vite, Node.js, Git" width="100%"/>
+
+<img src="profile/cards/16-animated-divider.svg" alt="" width="100%"/>
+
+## Numbers
+
+<div align="center">
+<img src="profile/cards/04-stats.svg" alt="Numbers: 55 public contributions in the last year, checked Dec 15, 2026, 5 languages, 1 live client build, 5 lanes of work" width="49%"/>
+<img src="profile/cards/04-languages.svg" alt="Languages by repository across the 16 language-tagged repos visible in the Dec 15, 2026 check: Python 31 percent, JavaScript 25, HTML 19, TypeScript 19, CSS 6. Bars scaled to the printed percent" width="49%"/>
+</div>
+
+<div align="center">
+<img src="profile/cards/19-summary-code.svg" alt="Code summary: 55 public contributions in the last year, checked Dec 15, 2026, 5 languages, 16 language-tagged repos in the check, Sky Broom Phase 1 public" width="49%"/>
+<img src="profile/cards/19-summary-shipping.svg" alt="Shipped: 1 live client build, MJE Financials, HyperChomp playable free in the browser, 11 Global Plug episodes shown here, 5 lanes of work" width="49%"/>
+</div>
+
+<img src="profile/cards/21-contributions-3d-stat.svg" alt="55 identical cubes, one cube equals one public contribution, last year, checked Dec 15, 2026, total only, not a calendar, no per-day data" width="100%"/>
+
+<img src="profile/cards/12-freight-log.svg" alt="Freight log: 55 public contributions in the last year, checked Dec 15, 2026. 55 identical ticks, total only, not a calendar, no per-day data" width="100%"/>
+
 <div align="center">
 <img src="https://raw.githubusercontent.com/zon3don-oss/zon3don-oss/output/snake-dark.svg" alt="Contribution snake animation"/>
 </div>
 
+<div align="center">
+<img src="profile/cards/08-radar-v2.svg" alt="Five lanes, equal markers, not skill scores: supply chain, games, software, content, client work" width="49%"/>
+<img src="profile/cards/09-milestones.svg" alt="Out now: MJE live, HyperChomp playable, Sky Broom Phase 1, The Global Plug" width="49%"/>
+</div>
+
+<img src="profile/cards/20-trophies-milestones.svg" alt="Verified milestones: MJE Financials one live client build, HyperChomp playable on itch.io, Sky Broom Phase 1 public repo, The Global Plug econ episodes on YouTube" width="100%"/>
+
+<img src="profile/cards/15-timeline.svg" alt="Ship log timeline" width="100%"/>
+
+<details>
+<summary><b>Receipts</b></summary>
+
+MJE is the one live client build. Private stays private. Ask me for the live link. Warehouse Hero is still building: no public link, no screenshot, that card is art. Screenshots are real gameplay. GIFs are intros, not gameplay. KEYLIGHT is not public here. 55 public contributions in the last year, checked Dec 15, 2026. Languages count repos, 16 language-tagged in that check, not lines of code. Radar markers are equal, not scores.
+
+</details>
+
+<img src="profile/cards/16-animated-divider.svg" alt="" width="100%"/>
+
+## Build with me or hire me
+
+<a href="https://www.instagram.com/cyarbroh"><img src="profile/cards/18-hire-me.svg" alt="Pull up. Bring the job. I build it. Instagram @cyarbroh" width="100%"/></a>
+
+**Want in, or want it built? Pull up:** [Instagram @cyarbroh](https://www.instagram.com/cyarbroh)
+
 ## Connect
 
 <div align="center">
-<a href="https://www.linkedin.com/in/colinyarborough"><img src="profile/cards/06-link-linkedin.svg" alt="LinkedIn — connect with Colin Yarbroh" width="49%"/></a>
-<a href="https://1061227717173.gumroad.com"><img src="profile/cards/06-link-gumroad.svg" alt="Gumroad — The Template Shop, Notion templates" width="49%"/></a>
+<a href="https://cyarbro.gumroad.com"><img src="profile/cards/06-link-gumroad.svg" alt="Gumroad, The Template Shop" width="49%"/></a>
+<a href="https://zon3don.itch.io/hyperchomp"><img src="profile/cards/05-hyperchomp.svg" alt="Play HyperChomp on itch.io" width="49%"/></a>
 </div>
 <div align="center">
-<a href="https://www.instagram.com/cyarbroh"><img src="profile/cards/06-link-instagram.svg" alt="Instagram — @cyarbroh, scan the QR code to follow" width="49%"/></a>
-<a href="mailto:cyarborough@students.pccc.edu"><img src="profile/cards/06-link-email.svg" alt="Email — cyarborough@students.pccc.edu" width="49%"/></a>
-</div>
-<div align="center">
-<a href="https://www.youtube.com/@theglobalplug"><img src="profile/cards/10-link-youtube.svg" alt="YouTube — The Global Plug, economics explained in motion" width="100%"/></a>
+<a href="https://www.instagram.com/cyarbroh"><img src="profile/cards/06-link-instagram.svg" alt="Instagram @cyarbroh, scan the QR code" width="49%"/></a>
 </div>
 
 <img src="profile/cards/07-footer.svg" alt="Thanks for stopping by. New projects land here as they ship." width="100%"/>
