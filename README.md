@@ -20,6 +20,8 @@
 
 **Tap in:** [Instagram @cyarbroh](https://www.instagram.com/cyarbroh)
 
+**Operations software, built like it has to work.** MJE live. [HyperChomp, play now](https://zon3don.itch.io/hyperchomp). [Sky Broom Phase 1](https://github.com/zon3don-oss/skybroom).
+
 ## What's moving
 
 <img src="profile/cards/02-status.svg" alt="What is moving: MJE Financials live, Warehouse Hero building, The Global Plug publishing, HyperChomp playable" width="100%"/>
