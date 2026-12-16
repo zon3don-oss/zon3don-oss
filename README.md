@@ -102,7 +102,13 @@ Code's open. Run it. Tell me how it flies.
 <img src="profile/cards/03-route.svg" alt="Supply chain route: source, receive, store, pick, ship" width="100%"/>
 <img src="profile/cards/03-stack.svg" alt="Tech stack: JavaScript, TypeScript, Python, HTML5, CSS3, React, Three.js, Vite, Node.js, Git" width="100%"/>
 
-**Toke Stack:** how I build. [zon3don-oss/toke-stack](https://github.com/zon3don-oss/toke-stack)
+### Toke Stack v1.2 · How I build with AI
+
+One entry file for Claude, Codex, or Cursor. Then only the lane and pack the job needs.
+
+Websites, software, games, video. Owner locks, mockups, QA proof, no slop.
+
+[zon3don-oss/toke-stack](https://github.com/zon3don-oss/toke-stack)
 
 <img src="profile/cards/16-animated-divider.svg" alt="" width="100%"/>
 
