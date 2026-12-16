@@ -6,19 +6,21 @@
 <img src="profile/cards/01-hero.svg" alt="Colin Yarbroh. Supply chain, software, games. I build the systems behind the work. Warehouse software, one live client build, games, economics in motion." width="100%"/>
 </picture>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=8B5CF6&background=04040900&center=true&vCenter=true&width=640&lines=Supply+Chain+Management+student;Building+warehouse+software;Shipping+games+and+websites" alt="Supply Chain Management student. Building warehouse software. Shipping games and websites."/>
+### I build the systems behind the work.
 
-<img src="https://komarev.com/ghpvc/?username=zon3don-oss&label=PROFILE%20VIEWS&color=7C3AED&style=flat-square" alt="Profile views"/>
+**[▶ Play HyperChomp](https://zon3don.itch.io/hyperchomp)**
+
+
 
 </div>
 
 ## Two doors
 
-**Build with me:** builders, sellers, creators. Want in? Pull up.
+**Build with me:** builders, sellers, creators. Bring the job.
 
-**Hire me:** warehouse software, websites, games, econ. You bring the problem. I build.
+**Hire me:** warehouse software, websites, games, economics. You bring the problem. I build.
 
-**Tap in:** [Instagram @cyarbroh](https://www.instagram.com/cyarbroh)
+**Instagram:** [Instagram @cyarbroh](https://www.instagram.com/cyarbroh)
 
 **Operations software, built like it has to work.** MJE live. [HyperChomp, play now](https://zon3don.itch.io/hyperchomp). [Sky Broom Phase 1](https://github.com/zon3don-oss/skybroom).
 
@@ -27,6 +29,16 @@
 <img src="profile/cards/02-status.svg" alt="What is moving: MJE Financials live, Warehouse Hero building, The Global Plug publishing, HyperChomp playable" width="100%"/>
 
 <img src="profile/cards/16-animated-divider.svg" alt="" width="100%"/>
+
+## Proof first
+
+<div align="center">
+<img src="assets/mje-live-proof.jpg" alt="MJE Financials live public site" width="32%"/>
+<img src="profile/cards/05-repo-warehouse.svg" alt="Warehouse Hero warehouse management software, in progress" width="32%"/>
+<a href="https://zon3don.itch.io/hyperchomp"><img src="assets/hyperchomp-real-gameplay.jpg" alt="HyperChomp real gameplay" width="32%"/></a>
+</div>
+
+**MJE live.** English, Spanish, booking, upload. · **Warehouse Hero.** Warehouse management software. In progress, no demo yet. · **[HyperChomp.](https://zon3don.itch.io/hyperchomp)** Playable now.
 
 ## Proof
 
@@ -42,6 +54,11 @@
 </div>
 
 **English. Spanish. Booking. Intake. Upload.** Warehouse Hero is in build mode.
+
+#### MJE, short version
+
+Tax practice needed one clean front door. Built English and Spanish, booking, intake, and document upload. Public screens only here. Client system and data stay private.
+
 
 ### Games
 
@@ -85,7 +102,7 @@ Code's open. Run it. Tell me how it flies.
 <a href="https://youtu.be/NlmvTbnZCGc"><img src="assets/global-plug-ep13.jpg" alt="The Global Plug episode 13 thumbnail" width="32%"/></a>
 </div>
 
-**Econ without the textbook voice.**
+**Economics without the textbook voice.**
 
 <a href="https://www.youtube.com/@theglobalplug"><img src="assets/global-plug-more-episodes-grid.jpg" alt="The Global Plug episode thumbnails: episodes 3, 4, 5, 6, 7, 8, 9, and 11" width="100%"/></a>
 
@@ -110,7 +127,22 @@ Websites, software, games, video. Owner locks, mockups, QA proof, no slop.
 
 [zon3don-oss/toke-stack](https://github.com/zon3don-oss/toke-stack)
 
+### Time Stack · What shipped
+
+Real dates. Real links. No draft padding.
+
+[zon3don-oss/time-stack](https://github.com/zon3don-oss/time-stack)
+
 <img src="profile/cards/16-animated-divider.svg" alt="" width="100%"/>
+
+<details>
+<summary><b>More</b></summary>
+
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=8B5CF6&background=04040900&center=true&vCenter=true&width=640&lines=Supply+Chain+Management+student;Building+warehouse+software;Shipping+games+and+websites" alt="Supply Chain Management student. Building warehouse software. Shipping games and websites."/>
+
+<img src="https://komarev.com/ghpvc/?username=zon3don-oss&label=PROFILE%20VIEWS&color=7C3AED&style=flat-square" alt="Profile views"/>
+</div>
 
 ## Numbers
 
@@ -137,9 +169,11 @@ Websites, software, games, video. Owner locks, mockups, QA proof, no slop.
 <img src="profile/cards/09-milestones.svg" alt="Out now: MJE live, HyperChomp playable, Sky Broom Phase 1, The Global Plug" width="49%"/>
 </div>
 
-<img src="profile/cards/20-trophies-milestones.svg" alt="Verified milestones: MJE Financials one live client build, HyperChomp playable on itch.io, Sky Broom Phase 1 public repo, The Global Plug econ episodes on YouTube" width="100%"/>
+<img src="profile/cards/20-trophies-milestones.svg" alt="Verified milestones: MJE Financials one live client build, HyperChomp playable on itch.io, Sky Broom Phase 1 public repo, The Global Plug economics episodes on YouTube" width="100%"/>
 
 <img src="profile/cards/15-timeline.svg" alt="Ship log timeline" width="100%"/>
+
+</details>
 
 <details>
 <summary><b>Receipts</b></summary>
@@ -150,11 +184,11 @@ MJE is the one live client build. Private stays private. Ask me for the live lin
 
 <img src="profile/cards/16-animated-divider.svg" alt="" width="100%"/>
 
-## Build with me or hire me
+## Make it real
 
-<a href="https://www.instagram.com/cyarbroh"><img src="profile/cards/18-hire-me.svg" alt="Pull up. Bring the job. I build it. Instagram @cyarbroh" width="100%"/></a>
+<a href="https://www.instagram.com/cyarbroh"><img src="profile/cards/18-hire-me.svg" alt="Let's build. Bring the job. I build it. Instagram @cyarbroh" width="100%"/></a>
 
-**Want in, or want it built? Pull up:** [Instagram @cyarbroh](https://www.instagram.com/cyarbroh)
+**Want it built?** [Instagram @cyarbroh](https://www.instagram.com/cyarbroh)
 
 ## Connect
 
